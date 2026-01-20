@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Optional: better default look */
+html,
+body{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
